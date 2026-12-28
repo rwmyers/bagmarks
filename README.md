@@ -1,5 +1,7 @@
 # BagMarks
 
+<img src="logo.svg" alt="BagMarks logo" width="120">
+
 A World of Warcraft addon for tagging the items in your bags as junk, for the Auction House, or for disenchanting.
 
 ## Features

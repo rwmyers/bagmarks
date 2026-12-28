@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: BagMarks
 ## Notes: Mark bag items as Junk (auto-sold at vendors) or Auction House. Alt+Right-click an item to cycle.
-## Author: You
+## Author: The BagMarks authors
 ## Version: 1.0.0
 ## SavedVariables: BagMarksDB
 

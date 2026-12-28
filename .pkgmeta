@@ -1,0 +1,5 @@
+package-as: BagMarks
+
+ignore:
+  - logo.svg
+  - README.md
